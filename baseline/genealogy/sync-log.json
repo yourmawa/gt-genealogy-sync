@@ -1,0 +1,44 @@
+[
+  {
+    "utc": "2026-12-14T20:29:31+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "BELLE-2/BELLE-Llama2-13B-chat-0.4M",
+      "Deci/DeciLM-6b",
+      "Qwen/Qwen3-4B",
+      "Writer/palmyra-large",
+      "baichuan-inc/Baichuan-7B",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "google/gemma-1.1-7b-it",
+      "inclusionAI/Ring-1T",
+      "stabilityai/StableBeluga1-Delta",
+      "togethercomputer/Pythia-Chat-Base-7B"
+    ],
+    "hf_unavailable": {},
+    "total": 2167,
+    "added": [
+      "imp_0be419c15fca74db0fd0c8be",
+      "imp_153a1b25e2cf32a241fc0746",
+      "imp_213a99766df2b98206ac4851",
+      "imp_35456b343aab2b3ec7e82e98",
+      "imp_70f418c9e8f3d5ea4e9af869",
+      "imp_b42472e411301f2d81ea5bfa",
+      "imp_fa252b1cc04750d45aa8b873"
+    ],
+    "updated": [
+      "imp_02b0ba6a3c9ec7d8fca8dfae",
+      "imp_06e0b851515ab0dc357d19f3",
+      "imp_0714ec1c3b37a3a13057240f",
+      "imp_08f5de46cf2c91c314d1c905",
+      "imp_09590bd7c6415dcaaaf16048",
+      "imp_0bd53b386837f33c583e2e5c",
+      "imp_0c32026aaa8a9eb305528153",
+      "imp_0c58fc0624ed6071c75de490",
+      "imp_855753129e8481910ed2e082",
+      "imp_9a04f4e6eaa9fbdbf3555eee"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "ce65b2aafdb0437786ba4748671948bf5f4b27ce1ecfb2118bc07c42c1f3931d"
+  }
+]

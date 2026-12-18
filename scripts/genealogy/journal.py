@@ -17,6 +17,14 @@ MONTHS = {
     'nl':'januari februari maart april mei juni juli augustus september oktober november december',
 }
 
+REASONS = {
+    'ru': ('Время ожидания истекло', 'Ошибка соединения', 'Некорректный JSON', 'Имя модели не совпало с адресом карточки', 'Некорректные метаданные карточки'),
+    'en': ('Request timed out', 'Connection failed', 'Invalid JSON', 'Model identity differs from the card URL', 'Invalid model-card metadata'),
+    'pl': ('Upłynął czas oczekiwania', 'Błąd połączenia', 'Niepoprawny JSON', 'Identyfikator modelu nie odpowiada adresowi karty', 'Niepoprawne metadane karty'),
+    'nl': ('Time-out', 'Verbinding mislukt', 'Ongeldige JSON', 'Modelidentiteit komt niet overeen met de kaart-URL', 'Ongeldige kaartmetadata'),
+}
+REASON_KEYS = ('timeout','connection','invalid_json','identity_mismatch','invalid_metadata')
+
 def pages(history, models):
     by_id = {model['id']:model for model in models}
     for lang, labels in LABELS.items():
@@ -41,7 +49,15 @@ def pages(history, models):
                 rows.append(f'<details><summary>{label} <b>{len(ids)}</b></summary><ul>{"".join(links)}</ul></details>')
             hf = [f'<li><a href="https://huggingface.co/{quote(repo)}">{escape(repo)}</a></li>' for repo in entry['hugging_face']]
             rows.append(f'<details><summary>{sources}</summary><p><a href="https://epoch.ai/data/ai-models-documentation">Epoch AI</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><p>Hugging Face</p><ul>{"".join(hf)}</ul></details>')
-            if entry.get('hf_unavailable'):
+            if entry.get('hf_skipped'):
+                reasons = dict(zip(REASON_KEYS, REASONS[lang]))
+                issues = []
+                for item in entry['hf_skipped']:
+                    reason = escape(reasons.get(item['reason'], item['reason']))
+                    link = 'https://huggingface.co/' + quote(item['repo'])
+                    issues.append(f'<li><a href="{link}">{escape(item["name"])}</a><small>{reason}</small></li>')
+                rows.append(f'<details><summary>{unavailable} <b>{len(issues)}</b></summary><ul>{"".join(issues)}</ul></details>')
+            elif entry.get('hf_unavailable'):
                 items=''.join(f'<li>{escape(repo)} · HTTP {int(code)}</li>' for repo,code in entry['hf_unavailable'].items())
                 rows.append(f'<details><summary>{unavailable}</summary><ul>{items}</ul></details>')
             sections.append(f'<article><header><div><h2>{date}</h2><time datetime="{escape(entry["utc"])}">{stamp:%H:%M} UTC</time></div><div class="count"><strong>{entry["total"]:,}</strong><small>{total}</small></div></header>{"".join(rows)}</article>'.replace(f'{entry["total"]:,}',f'{entry["total"]:,}'.replace(',',' ') if lang!='en' else f'{entry["total"]:,}'))

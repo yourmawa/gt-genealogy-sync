@@ -5,6 +5,7 @@ import json
 import re
 import subprocess
 import tempfile
+from http.client import HTTPException
 from urllib.error import HTTPError
 from pathlib import Path
 
@@ -64,18 +65,34 @@ def build(script, raw, get_metadata, stamp):
             fetched[repo] = model
     available = []
     unavailable = {}
+    skipped = []
     for repo, model in fetched.items():
         try:
             metadata = get_metadata(repo)
-        except HTTPError as exc:
-            if repo in pinned or exc.code not in (401,404,410):
-                raise
+            if (not isinstance(metadata, dict) or metadata.get('repo') != repo
+                    or not isinstance(metadata.get('base_models'), list)
+                    or not all(isinstance(x, str) for x in metadata['base_models'])):
+                raise ValueError('Invalid base-model metadata')
+        except (ValueError, AttributeError, OSError, HTTPException) as exc:
+            if isinstance(exc, HTTPError):
+                reason = f'HTTP {exc.code}'
+                unavailable[repo] = exc.code
+            elif isinstance(exc, TimeoutError) or isinstance(getattr(exc, 'reason', None), TimeoutError):
+                reason = 'timeout'
+            elif isinstance(exc, (OSError, HTTPException)):
+                reason = 'connection'
+            elif isinstance(exc, json.JSONDecodeError):
+                reason = 'invalid_json'
+            elif 'identity mismatch' in str(exc):
+                reason = 'identity_mismatch'
+            else:
+                reason = 'invalid_metadata'
+            skipped.append(dict(id=model['id'], name=model['name'], repo=repo, reason=reason))
             model['hf_checked'] = stamp
-            model['hf_status'] = exc.code
-            unavailable[repo] = exc.code
+            model['hf_status'] = exc.code if isinstance(exc, HTTPError) else reason
+            if len(skipped) == len(fetched):
+                raise
             continue
-        if metadata['repo'] != repo or not all(isinstance(x,str) for x in metadata['base_models']):
-            raise ValueError('Invalid model card for '+repo)
         model['hugging_face'] = metadata
         model['hf_checked'] = stamp
         model['hf_status'] = 200
@@ -83,7 +100,7 @@ def build(script, raw, get_metadata, stamp):
     merged = previous | incoming
     payload = dict(old, models=list(merged.values()), synchronized=stamp, retrieved=stamp[:10])
     encoded = json.dumps(payload, ensure_ascii=True, separators=(',',':')).replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026')
-    entry = dict(utc=stamp, epoch=EPOCH, attribution=old['attribution'], hugging_face=sorted(available), hf_unavailable=unavailable,
+    entry = dict(utc=stamp, epoch=EPOCH, attribution=old['attribution'], hugging_face=sorted(available), hf_unavailable=unavailable, hf_skipped=skipped,
                  total=len(merged), added=sorted(incoming.keys()-previous.keys()),
                  updated=sorted(k for k in incoming.keys() & previous.keys() if {f:v for f,v in previous[k].items() if f!='hf_checked'}!={f:v for f,v in incoming[k].items() if f!='hf_checked'}),
                  retained_missing=sorted(previous.keys()-incoming.keys()),

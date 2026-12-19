@@ -27,6 +27,23 @@ class SyncTest(unittest.TestCase):
         self.assertFalse(entry['updated'])
         self.assertEqual(parts(first)[0::2],parts(second)[0::2])
 
+    def test_one_failed_card_preserves_prior_metadata(self):
+        from journal import pages
+        first, _ = build(self.script, CSV, card, STAMP)
+        def partial(repo):
+            if repo.startswith('Qwen/'):
+                raise TimeoutError()
+            return dict(card(repo), revision='new')
+        result, entry = build(first, CSV, partial, STAMP)
+        models = parts(result)[1]['models']
+        self.assertEqual(models[0]['hugging_face'], card('Qwen/Qwen3-4B'))
+        self.assertEqual(models[1]['hugging_face']['revision'], 'new')
+        self.assertEqual(entry['hf_skipped'][0]['reason'], 'timeout')
+        for path, html in pages([entry], models):
+            self.assertIn('href="https://huggingface.co/Qwen/Qwen3-4B">Qwen3-4B', html)
+            if str(path).startswith('ru/'):
+                self.assertIn('Время ожидания истекло', html)
+
     def test_failure_does_not_write(self):
         from build import main
         targets=[ROOT/APP,ROOT/'genealogy/sync-log.json',ROOT/'client'/APP]

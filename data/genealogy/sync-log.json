@@ -228,5 +228,38 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "c60a4cf18b04b3b72f577e0f07de4fc192e77fefaa980f6dbb8eff654d9af039"
+  },
+  {
+    "utc": "2026-12-21T10:43:45+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "CausalLM/34b-beta",
+      "OpenAssistant/llama2-70b-oasst-sft-v10",
+      "Qwen/Qwen3-4B",
+      "Tele-AI/TeleChat2-115B",
+      "aisingapore/Llama-SEA-LION-v2-8B-IT",
+      "aisingapore/Llama-SEA-LION-v3-70B",
+      "bigscience/bloom-3b",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "stepfun-ai/Step-3.7-Flash",
+      "tiiuae/falcon-mamba-7b"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2172,
+    "added": [],
+    "updated": [
+      "imp_4b0a4e35f3e9e9fb7e614e22",
+      "imp_4bf7c42fd52cad68bf0eabae",
+      "imp_4ec84694b78678c8c17dd196",
+      "imp_510fc893aea352210ab70404",
+      "imp_518756a0cf48020401db156f",
+      "imp_53064b8ac7804f53bd75e771",
+      "imp_5328c9976cceb06d9f0d0eb5",
+      "imp_5744a4551238e6a45a7bfaed"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "b6f1dc1b26eac266b768aa07b303ef66c6d89c8e8f8c09c23993a5ce8fe80e58"
   }
 ]

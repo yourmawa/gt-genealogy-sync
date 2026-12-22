@@ -261,5 +261,42 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "b6f1dc1b26eac266b768aa07b303ef66c6d89c8e8f8c09c23993a5ce8fe80e58"
+  },
+  {
+    "utc": "2026-12-22T10:22:06+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "BelleGroup/BELLE-7B-0.6M",
+      "Qwen/Qwen3-4B",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "fnlp/moss-moon-003-base",
+      "ibm-granite/granite-3.1-8b-base",
+      "inclusionAI/Ring-2.6-1T",
+      "meta-llama/Meta-Llama-3-8B-Instruct",
+      "migtissera/Llama-3-70B-Synthia-v3.5",
+      "nvidia/NV-Embed-v2",
+      "nvidia/nemo-megatron-gpt-20B"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2175,
+    "added": [
+      "imp_320bf701634f442b747c1b4c",
+      "imp_4da7bc97237f4bf688c919a3",
+      "imp_c9740e0e4ece5277e68f5c38"
+    ],
+    "updated": [
+      "imp_586e464ef50942021f08e8d9",
+      "imp_591384e347159b51a935421b",
+      "imp_5a0ced894107d9f5581e26a6",
+      "imp_5ac4fb08d89968d843cca2cb",
+      "imp_5bc87a8b34467bbb976822c6",
+      "imp_5cba7b08b4241ef99296e663",
+      "imp_5e4038848a69a1c148498d2a",
+      "imp_5e49cfdc831af479c12bd348"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "74e3cb6811a6eba414b8396fa7484d393165ededc501133d47e759b591c77f81"
   }
 ]

@@ -331,5 +331,46 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "74e3cb6811a6eba414b8396fa7484d393165ededc501133d47e759b591c77f81"
+  },
+  {
+    "utc": "2026-12-24T10:30:39+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1",
+      "NousResearch/Hermes-2-Theta-Llama-3-70B",
+      "Qwen/Qwen3-4B",
+      "aisingapore/llama3.1-8b-cpt-sea-lionv3-base",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "deepseek-ai/DeepSeek-V2.5",
+      "lmsys/vicuna-33b-v1.3",
+      "paloalma/Le_Triomphant-ECE-TW3",
+      "zai-org/GLM-4.7-Flash"
+    ],
+    "hf_unavailable": {
+      "Nanbeige/Nanbeige2-16B-Chat": 401
+    },
+    "hf_skipped": [
+      {
+        "id": "imp_6ae1066b5687d45f427eb3fc",
+        "name": "Nanbeige2-16B-Chat",
+        "repo": "Nanbeige/Nanbeige2-16B-Chat",
+        "reason": "HTTP 401"
+      }
+    ],
+    "total": 2175,
+    "added": [],
+    "updated": [
+      "imp_6a00b5099c430bb866a57334",
+      "imp_6a6423c101fea61028febac0",
+      "imp_6ae1066b5687d45f427eb3fc",
+      "imp_6bc0b2e58e5cba868ca697fa",
+      "imp_6cd4d862fa244f2f40369e5b",
+      "imp_6d82a7bbf13ceb43f1d10dee",
+      "imp_715a5b27cdfe462f2a849565",
+      "imp_74c7593baf6fd29507b75cd8"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
   }
 ]

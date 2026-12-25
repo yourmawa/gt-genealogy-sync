@@ -372,5 +372,38 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
+  },
+  {
+    "utc": "2026-12-25T10:40:59+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "BELLE-2/BELLE-VL",
+      "INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1",
+      "NousResearch/Nous-Hermes-2-Yi-34B",
+      "Qwen/Qwen3-4B",
+      "bigscience/bloom-3b",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "inclusionAI/Ling-flash-base-2.0",
+      "lmsys/vicuna-13b-v1.5",
+      "qihoo360/360Zhinao3-7B-O1.5",
+      "trend-cybertron/Llama-Primus-Nemotron-70B-Base"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2175,
+    "added": [],
+    "updated": [
+      "imp_760633f5ffe3e1608c95504d",
+      "imp_771fc4b8d93412413478f05e",
+      "imp_79912294799ef5de54047048",
+      "imp_7cf3d74ecf320a029f23736e",
+      "imp_7f5fee0c62b9dd1f38e261c2",
+      "imp_806ec1c0ae5c494403ccf292",
+      "imp_8250684c6cc0893efbbb4d3d",
+      "imp_82b1d7503cbd6265d0bf777b"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
   }
 ]

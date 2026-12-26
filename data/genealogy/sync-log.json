@@ -405,5 +405,52 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
+  },
+  {
+    "utc": "2026-12-26T10:08:46+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "BelleGroup/BELLE-7B-2M",
+      "LumiOpen/Viking-33B",
+      "MTSAIR/MultiVerse_70B",
+      "Qwen/Qwen3-4B",
+      "THUDM/GLM-Z1-Rumination-32B-0414",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "openchat/openchat_3.5",
+      "stabilityai/stablelm-zephyr-3b"
+    ],
+    "hf_unavailable": {
+      "mosaicml/mpt-30b": 401,
+      "KT-AI/midm-bitext-S-7B-inst-v1": 401
+    },
+    "hf_skipped": [
+      {
+        "id": "imp_85e02298adaf1720712ce900",
+        "name": "MPT-30B",
+        "repo": "mosaicml/mpt-30b",
+        "reason": "HTTP 401"
+      },
+      {
+        "id": "imp_86b883e8641ab7695d29c3c0",
+        "name": "Mi:dm 7B",
+        "repo": "KT-AI/midm-bitext-S-7B-inst-v1",
+        "reason": "HTTP 401"
+      }
+    ],
+    "total": 2175,
+    "added": [],
+    "updated": [
+      "imp_82fe1926efd9d5497f07a1cb",
+      "imp_8315efef9df9191989676e29",
+      "imp_85e02298adaf1720712ce900",
+      "imp_86b883e8641ab7695d29c3c0",
+      "imp_8791e69cc258fd93c0cb1e44",
+      "imp_8be2d50cef3d923599ab79d5",
+      "imp_9068005519951fb393eed407",
+      "imp_924ebb26d09a88f3d106fb80"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
   }
 ]

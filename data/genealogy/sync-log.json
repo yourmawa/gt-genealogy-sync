@@ -485,5 +485,38 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
+  },
+  {
+    "utc": "2026-12-28T11:39:51+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "CausalLM/14B",
+      "Efficient-Large-Model/VILA1.5-40b",
+      "Qwen/Qwen3-4B",
+      "apple/DCLM-7B",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "mistralai/Mistral-Medium-3.5-128B",
+      "moonshotai/Kimi-K3.1-Pro",
+      "openbmb/MiniCPM3-4B",
+      "paloalma/TW3-JRGL-v2",
+      "xverse/XVERSE-MoE-A4.2B"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2175,
+    "added": [],
+    "updated": [
+      "imp_a5430fbbb4e5bef93f3e073c",
+      "imp_a9d3981810a51456e64cd16a",
+      "imp_ab5e6901689d2142b6b77332",
+      "imp_ac4d3384617c2b3d5f1cc44c",
+      "imp_ace6a88f37ccaa6233e7ffbf",
+      "imp_b0d52537da61a5fcf0ff76e7",
+      "imp_b2bc9ad8c8f834f13981a6f8",
+      "imp_b5635f43193da254bf3188e9"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
   }
 ]

@@ -518,5 +518,38 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "0ce867cf6d8537299e5f6ff824c1a995411d409d5648dc84b63ec0d058ca7ee3"
+  },
+  {
+    "utc": "2026-12-29T11:08:58+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "AI-Sweden-Models/gpt-sw3-40b",
+      "BelleGroup/BELLE-7B-1M",
+      "Qwen/Qwen3-4B",
+      "aisingapore/SEA-LION-v1-7B-IT",
+      "aisingapore/sea-lion-7b",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "ibm-granite/granite-3.2-8b-instruct",
+      "matsuo-lab/weblab-10b",
+      "tencent/Hy3"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2175,
+    "added": [],
+    "updated": [
+      "imp_b5da72edde3ad99d7ecd9919",
+      "imp_b7c27f49d8c6fa3ffa4add2c",
+      "imp_b9172dc8ce41f38df55c0ec8",
+      "imp_bbabf2c604038cbf3bb197bc",
+      "imp_c0f465f5bf18b84f0f4d9cd0",
+      "imp_c404a637a37815475879339a",
+      "imp_c465bf50c1841055bc330afd",
+      "imp_c5a19bb855d845b6200ddecb"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "bf8f130106f4a0e99a45f5d69eba9ade3afdd1b904d6fde3c8558593ee0f1052"
   }
 ]

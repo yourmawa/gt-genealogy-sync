@@ -627,5 +627,48 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "cbbb63a8e99fab3bbde4db7af138525f235ffae34f189535f2216058587bb189"
+  },
+  {
+    "utc": "2027-01-01T11:13:22+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "PleIAs/Pleias-350m-Preview",
+      "Qwen/Qwen3-4B",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "microsoft/MAI-DS-R1",
+      "mistralai/Magistral-Small-2509",
+      "mistralai/Mistral-Large-Instruct-2411",
+      "naver-hyperclovax/HyperCLOVAX-SEED-Think-32B",
+      "rinna/japanese-gpt-1b"
+    ],
+    "hf_unavailable": {
+      "blog/falcon3": 401
+    },
+    "hf_skipped": [
+      {
+        "id": "imp_daf12e553c68bde9d1317a1d",
+        "name": "Falcon3-7B",
+        "repo": "blog/falcon3",
+        "reason": "HTTP 401"
+      }
+    ],
+    "total": 2177,
+    "added": [
+      "imp_3f480813455ad90893f3227e"
+    ],
+    "updated": [
+      "imp_99e019d75bd49dae19620253",
+      "imp_daf12e553c68bde9d1317a1d",
+      "imp_dfe2dbb4b7ca8ec31938ed7f",
+      "imp_e2aab41e5f812949e1054dcb",
+      "imp_e40a6c35c69612ed0cb1e000",
+      "imp_e4e28369147b8778ae7b9472",
+      "imp_e68b80838241a73b7641f2c0",
+      "imp_e786aaf4c053005516549d82"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "d893524c58260a040b0a990200e69c8579842862d7c7a39517b346533856ef2f"
   }
 ]

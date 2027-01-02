@@ -670,5 +670,39 @@
     ],
     "retained_missing": [],
     "epoch_sha256": "d893524c58260a040b0a990200e69c8579842862d7c7a39517b346533856ef2f"
+  },
+  {
+    "utc": "2027-01-02T10:29:31+00:00",
+    "epoch": "https://epoch.ai/data/all_ai_models.csv",
+    "attribution": "Epoch AI, Data on AI models, CC BY 4.0, https://epoch.ai/data/ai-models-documentation",
+    "hugging_face": [
+      "DMindAI/DMind-1",
+      "Qwen/Qwen3-4B",
+      "THUDM/GLM-4-9B-0414",
+      "bigscience/bloom-3b",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "jondurbin/airoboros-l2-70b-2.1",
+      "moonshotai/Kimi-K3",
+      "nasa-impact/nasa-smd-ibm-v0.1",
+      "smallcloudai/Refact-1_6B-fim",
+      "stockmark/stockmark-13b"
+    ],
+    "hf_unavailable": {},
+    "hf_skipped": [],
+    "total": 2177,
+    "added": [],
+    "updated": [
+      "imp_e8327c764b9eec5beb8ab3d7",
+      "imp_ea3aebfd55ac19c798060238",
+      "imp_ea893e290077e041e28f9564",
+      "imp_ed9988bf0b20bcffd1ba88ae",
+      "imp_ed9d4296dedfcba8d5f92417",
+      "imp_edcdb81727370990c8c0f3f4",
+      "imp_f02dea83e1702e24ef865817",
+      "imp_f3994c9bd3bb640f43894b8c",
+      "imp_fa252b1cc04750d45aa8b873"
+    ],
+    "retained_missing": [],
+    "epoch_sha256": "f3505dc91eb76920cb55b5e16b547a18a6bb850fec87f12bc339fcb6ee604ffe"
   }
 ]
